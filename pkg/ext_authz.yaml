@@ -11,6 +11,7 @@ spec:
   provider:
     name: asm-userauth-grpc
   rules:
-  - to:
-    - operation:
-        notPaths: ["/ip"]
+  # Match all requests so every path goes through ext_authz.
+  # Do not ship notPaths exclusions in this package; operators who need
+  # unauthenticated paths must explicitly configure them.
+  - {}

@@ -13,7 +13,7 @@ spec:
       name: https
       protocol: HTTPS
       number: 443
-    hosts:  # kpt-set ${hosts}
+    hosts:  # kpt-set: ${hosts}
     - '*'
     tls:
       credentialName: userauth-tls-cert
@@ -28,7 +28,7 @@ metadata:
 spec:
   gateways:
   - userauth
-  hosts:  # kpt-set ${hosts}
+  hosts:  # kpt-set: ${hosts}
   - '*'
   http:
   - name: user-auth-route
